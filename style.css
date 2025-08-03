@@ -1,0 +1,182 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 50px;
+    padding: 5px;
+    background-color:  aqua;
+    text-align: none;
+}
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+nav {
+    margin: 20px 0;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: #333;
+    text-decoration: none;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 5px;
+}
+h2 {
+    color: #333;
+}
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #333;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+/* Collections Section */
+#collections {
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 5px;
+}
+#collections h2 {
+    color: black;
+}
+#collections ul {
+    list-style:inside;
+    padding: 0;
+    margin: 0;
+    line-height: 1.6;
+
+}
+#collections ul li {
+    margin: 10px 0;
+}
+#collections ul li a {
+    color: black;
+    text-decoration: none;
+}
+#collections ul li a:hover {
+    text-decoration: underline;
+}
+/* About Us Section */
+#about-us {
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 5px;
+}
+#about-us h2 {
+    color: #28a745;
+}
+#about-us p {
+    line-height: 1.6;
+    color: #555;
+}
+/* Ladies Collection */
+#ladies-collection {
+    background-color: #fff3cd;
+    padding: 20px;
+    border-radius: 5px;
+}
+#ladies-collection h2 {
+    color: #856404;
+}
+#ladies-collection p {
+    line-height: 1.6;
+    color: #212529;
+}
+/* Gents Collection */
+#gents-collection {
+    background-color: #d4edda;
+    padding: 20px;
+    border-radius: 5px;
+}
+#gents-collection h2 {
+    color: #155724;
+}
+#gents-collection p {
+    line-height: 1.6;
+    color: #212529;
+}
+/* Kids Collection */
+#kids-collection {
+    background-color: #cce5ff;
+    padding: 20px;
+    border-radius: 5px;
+}   
+#kids-collection h2 {
+    color: #004085;
+}
+#kids-collection p {
+    line-height: 1.6;
+    color: #212529;
+}
+/* Shoes Collection */
+#shoes-collection {
+    background-color: #f8d7da;
+    padding: 20px;
+    border-radius: 5px;
+    
+}
+#shoes-collection h2 {
+    color: #721c24;
+}
+#shoes-collection p {
+    line-height: 1.6;
+    color: #212529;
+}
+/* Accessories Collection */
+#accessories-collection {
+    background-color: #fff3cd;
+    padding: 20px;
+    border-radius: 5px;
+}
+#accessories-collection h2 {
+    color: #856404;
+}
+#accessories-collection p {
+    line-height: 1.6;
+    color: #212529;
+}
+/* Footer */
+footer {
+    background-color: #333;
+    color: blue;
+    padding: 10px 0;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+/* Responsive Design for Footer */
+@media (max-width: 600px) {
+    footer {
+        padding: 15px 0;
+    }
+}
+  
